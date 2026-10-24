@@ -8,10 +8,10 @@ I build and operate systems with Go, Python, PostgreSQL, RabbitMQ, and Kubernete
 
 ## What I work on
 
-* **HunerAI:** As a Founding Engineer, I design and operate backend and infrastructure for a production AI platform in the pharmacy domain. My work includes event-driven processing, cross-service consistency, observability, provider resilience, and production operations.
+* **HünerEcza (formerly HünerAI):** As Co-Founder and Founding Engineer, I design and operate backend and infrastructure for a production AI platform in the pharmacy domain. My work includes event-driven processing, cross-service consistency, observability, provider resilience, and production operations.
 * **Linux kernel:** I contribute fixes and stable backport analysis, primarily around MediaTek Bluetooth and Wi-Fi drivers.
 * **Evo-Sched:** I am researching Kubernetes scheduling through live workload replays and noise-aware multi-objective evaluation.
-* **GDG on Campus IKCU:** I lead a 30-person chapter team and coordinate technical events, speakers, partnerships, and community operations.
+* **GDG on Campus IKCU:** I lead a 30+ person chapter team and coordinate technical events, speakers, partnerships, and community operations.
 
 ## Open source
 
@@ -30,9 +30,7 @@ A parameterized Kubernetes scheduler and noise-aware multi-objective evaluation 
 
 ### Can You Detect the Difference?
 
-First-author research comparing diffusion- and autoregressive-model text across 3,000 samples, achieving 0.993 AUC for human-versus-AI detection. Presented at ICETAI 2026.
-
-[Read the paper on arXiv](https://arxiv.org/abs/2507.10475)
+First-author research comparing diffusion- and autoregressive-model text. The preprint is on [arXiv](https://arxiv.org/abs/2507.10475); an extended version, evaluated on 3,000 samples and reaching 0.993 AUC for human-versus-AI detection, was presented at ICETAI 2026.
 
 ### STOX
 

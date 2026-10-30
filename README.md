@@ -4,7 +4,7 @@ Software engineer focused on distributed systems, Linux, backend infrastructure,
 
 I build and operate systems with Go, Python, PostgreSQL, RabbitMQ, and Kubernetes. I am currently studying Computer Engineering at Izmir Katip Celebi University and working across production AI, open-source systems, and distributed systems research.
 
-[LinkedIn](https://linkedin.com/in/ismailtarim) | [Email](mailto:me@ismailtarim.dev) | [ORCID](https://orcid.org/0009-0009-0503-8917)
+[Website](https://ismailtarim.dev) | [LinkedIn](https://linkedin.com/in/ismailtarim) | [Email](mailto:me@ismailtarim.dev) | [ORCID](https://orcid.org/0009-0009-0503-8917)
 
 ## What I work on
 
@@ -15,10 +15,12 @@ I build and operate systems with Go, Python, PostgreSQL, RabbitMQ, and Kubernete
 
 ## Open source
 
-I authored two fixes for the MediaTek Bluetooth driver, correcting subsystem-reset paths that could report failed resets as successful. Both fixes were merged into mainline for Linux 7.3 and backported to multiple stable series.
+I authored three fixes for the MediaTek Bluetooth driver. Two correct subsystem-reset paths that could report failed resets as successful; both were merged into mainline for Linux 7.3 and backported to multiple stable series.
 
 * [`59c3ee19ca88`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=59c3ee19ca88)
 * [`21b50c24843b`](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=21b50c24843b)
+
+The third fixes error handling in `btmtk_usb_isointf_init()` and is accepted into bluetooth-next, on its way to the next merge window: [patch](https://lore.kernel.org/all/20261029224022.1233751-1-ismailtarim7@gmail.com/).
 
 I also identified and nominated an existing mt76 Wi-Fi NULL-dereference fix for stable backporting. It shipped in Linux 7.1.4 and was later tracked as CVE-2026-64325.
 
